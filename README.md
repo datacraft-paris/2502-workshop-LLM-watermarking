@@ -1,9 +1,19 @@
-# HANDS-ON LLM WATERMARKING
+<p align="center">
+  <img src="assets/datacraft_logo.svg" alt="Logo" width="337"/>
+</p>
+<br/>
+
+# HANDS-ON LLM WATERMARKING - 2025/02/20
 
 ## What you will learn in this workshop:
 – implementation of the greenlist/redlist watermarking technique, which is employed by LLM providers to watermark outputs. 
 
 – development of an interactive web app, which will showcase the active detector you built before.
+
+# Table of contents
+
+1. [**Setup**](#Setup)
+2. [**Workshop program**](#workshop-program)
 
 # Setup
 ## Installation
